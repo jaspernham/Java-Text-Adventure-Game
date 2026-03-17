@@ -1,0 +1,48 @@
+TF
+In Java, an int can store a decimal.
+false
+TF
+The main method is the generally the starting point for a Java program.
+true
+TF
+The == operator is used to compare Strings.
+false
+TF
+A while loop will run as long as its condition is true.
+true
+TF
+Arrays in Java start indexing at 1.
+false
+TF
+The Scanner class is used for user input.
+true
+TF
+A boolean variable can only store true or false.
+true
+TF
+The keyword new is used to create an object.
+true
+TF
+Characters are stored as numbers in ASCII.
+true
+TF
+IO.println() is used to print text to the console.
+true
+TF
+A for loop must always run at least once.
+false
+TF
+Methods can return a value in Java.
+true
+TF
+Java is a compiled programming language.
+true
+TF
+The break statement can be used to exit a loop early.
+true
+TF
+An int and a double are the same data type.
+false
+TF
+A variable must be declared before it can be used.
+true

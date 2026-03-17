@@ -1,0 +1,47 @@
+MC
+What of these is not a primitive data type?
+int
+double
+String
+boolean
+C
+MC
+Which method is most often used for starting the Java program?
+start()
+run()
+main()
+methodRun()
+C
+MC
+Which data type will store a whole number?
+double
+int
+boolean
+char
+B
+MC
+What symbol is used for ending a Java line?
+!
+.
+;
+,
+C
+MC
+Which class is used for user input?
+Input
+Console
+Scanner
+Reader
+C
+TF
+Java is an object oriented programming language.
+true
+TF
+Java programs will run without compilation.
+false
+TF
+An int can store a decimal value.
+false
+TF
+The if statement is used for making decisions.
+true
